@@ -2,3 +2,5 @@
 .DS_Store
 CodexQuickChat.app/
 *.xcuserstate
+
+.omx/
